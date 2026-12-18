@@ -40,13 +40,6 @@ export const competitions: Competition[] = [
   },
   {
     year: "2025",
-    name: "第十二屆香港創新科技國際發明展",
-    project: "Construction Engineering 3D Modeling AI Automatic Verification and Management System",
-    award: "金牌",
-    scope: "國際性",
-  },
-  {
-    year: "2025",
     name: "全國大專院校產學創新實作競賽",
     project: "基於無人機與深度學習之營建工地多維度監測系統",
     award: "第三名",
